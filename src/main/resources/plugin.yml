@@ -1,0 +1,8 @@
+name: Eldoria
+version: '1.0'
+main: eldoria.Rpg
+api-version: '26.4'
+commands:
+  rpg:
+    description: Eldoria RPG commands
+    usage: /rpg <play|quests|bounty 1-3|stats|recipes|npc|give id>
